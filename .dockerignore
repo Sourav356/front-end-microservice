@@ -1,0 +1,21 @@
+# Dependencies installed locally
+node_modules
+
+# Git metadata
+.git
+.gitignore
+
+# Docker meta
+.dockerignore
+Dockerfile
+
+# Tests & docs (not needed in runtime)
+test
+README.md
+LICENSE
+
+# Logs & env
+*.log
+.env
+.env.*
+
